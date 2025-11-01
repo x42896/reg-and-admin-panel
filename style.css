@@ -1,0 +1,8 @@
+:root{font-family:system-ui,-apple-system;line-height:1.4}
+body{margin:20px;background:#f6f7fb;color:#222}
+.wrap{max-width:760px;margin:0 auto}
+.card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.06);margin-bottom:16px}
+label{display:block;margin:8px 0}
+input{width:100%;padding:8px;border:1px solid #cfd6e3;border-radius:6px}
+button{margin-top:10px;padding:8px 12px;border-radius:6px;border:0;background:#2563eb;color:#fff;cursor:pointer}
+.error{color:#d9534f;margin-top:6px}

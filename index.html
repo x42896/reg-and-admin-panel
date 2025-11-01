@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Урок 1 — Регистрация на чистом JS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>Урок 1 — Регистрация и вход (локально)2</h1>
+
+    <section class="card" id="forms">
+      <h2>Регистрация</h2>
+      <form id="regForm" autocomplete="off">
+        <label>Имя<br><input name="username" id="reg-username" required></label>
+        <label>Email<br><input name="email" id="reg-email" type="email" required></label>
+        <label>Пароль<br><input name="password" id="reg-password" type="password" required></label>
+        <div class="error" id="reg-error"></div>
+        <button type="submit">Зарегистрироваться</button>
+      </form>
+    </section>
+
+    <section class="card" id="login">
+      <h2>Вход</h2>
+      <form id="loginForm" autocomplete="off">
+        <label>Email<br><input name="email" id="login-email" type="email" required></label>
+        <label>Пароль<br><input name="password" id="login-password" type="password" required></label>
+        <div class="error" id="login-error"></div>
+        <button type="submit">Войти</button>
+      </form>
+    </section>
+
+    <section class="card" id="dashboard" hidden>
+      <h2>Личный кабинет</h2>
+      <p>Имя: <span id="dash-name"></span></p>
+      <p>Баланс: <span id="dash-balance"></span> бонусов</p>
+      <button id="logoutBtn">Выйти</button>
+    </section>
+  </main>
+
+  <script src="js/first.js"></script>
+</body>
+</html>
